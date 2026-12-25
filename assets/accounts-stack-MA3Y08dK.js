@@ -1,0 +1,1 @@
+var e=`/assets/accounts-stack-BITQl9ih.svg`;export{e as t};
